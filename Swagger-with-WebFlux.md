@@ -55,6 +55,15 @@ tasks.named('test') {
 ## 2. `application.yml` 파일 수정하기
 
 ```` bash
+server:
+  servlet:
+    context-path: /
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css,text/javascript,application/javascript,application/json
+    min-response-size: 1024
+  http2:
+    enabled: true
 com:
   example:
     backend_webflux:
