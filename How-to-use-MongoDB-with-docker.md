@@ -45,3 +45,12 @@ spring:
 ```` bash
 docker-compose up
 ````
+실행 중인 도커 컨테이너 모습
+
+![image](https://user-images.githubusercontent.com/61505572/185516818-629b1bed-b366-45ca-8ee8-a002ce993458.png)
+
+mongo_test 스펙
+
+![image](https://user-images.githubusercontent.com/61505572/185516894-e68ad06c-fcd8-441b-8396-cc587e8d33a2.png)
+
+도커에 몽고디비를 올려서 사용하려고 세팅할 당시에, 한 가지 문제 상황을 겪은 적이 있다. spring application.yml 파일에 `localhost:27017`로 지정해서 몽고 디비 연결을 하도록 했다. 그러나 연결은 자꾸만 실패라고 보여졌다. 그래서 localhost 대신에 위에 보이는 사진의 port를 그대로 작성했다. 그랬더니 실행이 되었다.
